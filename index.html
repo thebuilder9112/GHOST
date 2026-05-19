@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I CAN SEE YOU!</title>
+    <style>
+        /* Classic terminal style styling */
+        body {
+            background-color: #000000;
+            color: #00ff00; /* Crisp terminal green */
+            font-family: "Consolas", "Lucida Console", "Courier New", monospace;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        .header {
+            color: #00ff00; /* Terminal green */
+            margin-bottom: 24px;
+            white-space: pre-line;
+        }
+
+        .command-line {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .prompt {
+            color: #00ff00; /* Green GHOST> prompt */
+            margin-right: 8px;
+        }
+
+        .message {
+            color: #00ff00; /* Changed back to terminal green */
+            font-weight: bold;
+        }
+
+        /* Blinking block terminal cursor */
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 1.2rem;
+            background-color: #00ff00; /* Classic green */
+            margin-left: 4px;
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">Microsoft Windows [Version 10.0.22631]
+(c) Microsoft Corporation. All rights reserved.</div>
+
+    <div class="command-line">
+        <span class="prompt">GHOST&gt;</span>
+        <span class="message">I CAN SEE YOU!</span>
+        <span class="cursor"></span>
+    </div>
+
+</body>
+</html>
