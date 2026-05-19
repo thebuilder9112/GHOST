@@ -13,13 +13,13 @@
             margin: 0;
             padding: 20px;
             box-sizing: border-box;
-            line-height: 1.6;
+            line-height: 1.4; /* Slightly reduced line height for tighter look */
             font-size: 1.1rem;
         }
 
         .header {
             color: #00ff00; /* Terminal green */
-            margin-bottom: 24px;
+            margin-bottom: 20px; /* Reduced space after header */
             white-space: pre-line;
         }
 
@@ -27,6 +27,7 @@
             display: flex;
             align-items: center;
             flex-wrap: wrap;
+            margin-bottom: 2px; /* Reduced space between terminal lines */
         }
 
         .prompt {
@@ -35,7 +36,7 @@
         }
 
         .message {
-            color: #00ff00; /* Changed back to terminal green */
+            color: #00ff00; /* Terminal green */
             font-weight: bold;
         }
 
@@ -61,9 +62,16 @@
     <div class="header">Microsoft Windows [Version 10.0.22631]
 (c) Microsoft Corporation. All rights reserved.</div>
 
+    <!-- First Line -->
     <div class="command-line">
         <span class="prompt">GHOST&gt;</span>
-        <span class="message">I CAN SEE YOU! Wanna Cry! >=)</span>
+        <span class="message">I CAN SEE YOU!</span>
+    </div>
+
+    <!-- Second Line -->
+    <div class="command-line">
+        <span class="prompt">GHOST&gt;</span>
+        <span class="message">Wanna Cry &gt;=)</span>
         <span class="cursor"></span>
     </div>
 
